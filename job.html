@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Search Portal</title>
+<link rel="stylesheet" href="job.css">
+</head>
+
+<body>
+
+<h1>Job Portal</h1>
+
+<div class="filters">
+  <input type="text" id="search" placeholder="Search job..." onkeyup="filterJobs()">
+
+  <select id="category" onchange="filterJobs()">
+    <option value="">All Categories</option>
+    <option value="Frontend">Frontend</option>
+    <option value="Backend">Backend</option>
+    <option value="Design">Design</option>
+    <option value="Data">Data</option>
+  </select>
+</div>
+
+<div id="job-container"></div>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2> Application Submitted!</h2>
+    <p id="popup-text"></p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script src="job.js"></script>
+</body>
+</html>
